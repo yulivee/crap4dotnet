@@ -1,3 +1,6 @@
+> **This repository has moved.** Development continues at
+> https://github.com/SINC-GmbH/crap4dotnet. This repository is archived.
+
 # crap4dotnet
 
 A .NET port of Robert C. Martin's CRAP (Change Risk Anti-Pattern) tools
